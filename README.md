@@ -1,8 +1,10 @@
 Summarize the project and what problem it was solving.
+
  -The project that I chose was project 2 where I developed an application that allows users to see how their investments will grow over a certain amount of years. It took into consideration the APR, the amount of the initial investment, and the amount of the monthly investments(if any).
  
 What did you do particularly well?
- -I liked the way th
+
+ -I liked the way the program flowed. The organization of it was well done.
 
 Where could you enhance your code? How would these improvements make your code more efficient, secure, and so on?
 
